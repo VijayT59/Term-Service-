@@ -1,0 +1,849 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Terms & Conditions | STAR NET BROADBAND</title>
+
+  <meta name="description" content="Read STAR NET BROADBAND Terms and Conditions covering broadband services, plans, payments, installation, usage, refunds and customer responsibilities.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#071426">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #071426;
+      --card: #101f35;
+      --text: #f4f7ff;
+      --muted: #a9b6ca;
+      --blue: #38a5ff;
+      --cyan: #35e0e7;
+      --border: rgba(255,255,255,.09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: white;
+    }
+
+    .navbar {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 7%;
+      border-bottom: 1px solid var(--border);
+      background: rgba(7,20,38,.95);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(15px);
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+      color: white;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .back-link {
+      border: 1px solid var(--border);
+      padding: 9px 17px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 95px 20px 75px;
+      background:
+        radial-gradient(ellipse at top, rgba(28,126,220,.22), transparent 65%);
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--cyan);
+      border: 1px solid rgba(53,224,231,.3);
+      background: rgba(53,224,231,.07);
+      padding: 7px 16px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 23px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 62px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #38a5ff, #35e0e7);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+      font-size: 15px;
+    }
+
+    .updated {
+      margin-top: 25px;
+      font-size: 12px;
+      color: #8293ac;
+    }
+
+    .container {
+      width: min(100% - 36px, 1050px);
+      margin: 0 auto 90px;
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 100px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 23px 18px;
+    }
+
+    .sidebar h3 {
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 8px 10px;
+      border-radius: 7px;
+      transition: .2s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(53,224,231,.08);
+      color: var(--cyan);
+    }
+
+    .content {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 38px;
+    }
+
+    .section {
+      margin-bottom: 39px;
+      scroll-margin-top: 110px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section h2 {
+      font-size: 20px;
+      margin-bottom: 14px;
+      letter-spacing: -.4px;
+    }
+
+    .section h2 span {
+      color: var(--cyan);
+      margin-right: 9px;
+    }
+
+    .section p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .section ul {
+      padding-left: 23px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      padding: 20px;
+      background: rgba(53,224,231,.06);
+      border: 1px solid rgba(53,224,231,.17);
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+    }
+
+    .contact-card {
+      background: linear-gradient(120deg, #103b65, #102a46);
+      border: 1px solid rgba(56,165,255,.25);
+      padding: 27px;
+      border-radius: 15px;
+      margin-top: 18px;
+    }
+
+    .contact-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      font-size: 14px;
+      color: #c1d5ec;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 35px 20px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    @media(max-width: 800px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: relative;
+        top: 0;
+      }
+
+      .sidebar nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3px;
+      }
+
+      .content {
+        padding: 25px 20px;
+      }
+
+      .hero {
+        padding: 70px 20px 55px;
+      }
+    }
+
+    @media(max-width: 450px) {
+      .navbar {
+        padding: 0 17px;
+      }
+
+      .logo {
+        font-size: 17px;
+      }
+
+      .back-link {
+        font-size: 11px;
+        padding: 8px 12px;
+      }
+
+      .sidebar nav {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      STAR NET <span>BROADBAND</span>
+    </a>
+
+    <a href="index.html" class="back-link">
+      ← Back to Home
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="tag">SERVICE TERMS & AGREEMENT</div>
+
+    <h1>Terms & <span>Conditions</span></h1>
+
+    <p>
+      Please read these Terms and Conditions carefully before
+      purchasing, subscribing to or using STAR NET BROADBAND
+      internet services.
+    </p>
+
+    <div class="updated">
+      Effective Date: 17 December 2026
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>ON THIS PAGE</h3>
+
+      <nav>
+        <a href="#agreement">1. Agreement</a>
+        <a href="#services">2. Our Services</a>
+        <a href="#plans">3. Plans & Pricing</a>
+        <a href="#payment">4. Payments</a>
+        <a href="#installation">5. Installation</a>
+        <a href="#speed">6. Internet Speed</a>
+        <a href="#usage">7. Fair Usage Policy</a>
+        <a href="#availability">8. Service Availability</a>
+        <a href="#responsibility">9. Customer Responsibilities</a>
+        <a href="#equipment">10. Equipment & Router</a>
+        <a href="#refund">11. Cancellation & Refunds</a>
+        <a href="#suspension">12. Suspension & Termination</a>
+        <a href="#liability">13. Liability</a>
+        <a href="#privacy">14. Privacy</a>
+        <a href="#changes">15. Changes to Terms</a>
+        <a href="#law">16. Governing Law</a>
+        <a href="#contact">17. Contact Us</a>
+      </nav>
+    </aside>
+
+    <!-- TERMS CONTENT -->
+    <article class="content">
+
+      <section class="section" id="agreement">
+        <h2><span>01.</span> Agreement to Terms</h2>
+
+        <p>
+          Welcome to STAR NET BROADBAND. These Terms and Conditions
+          govern your access to and use of our broadband internet
+          services, website and related customer support facilities.
+        </p>
+
+        <p>
+          By requesting a new connection, subscribing to a plan,
+          making a payment or using our services, you agree to
+          comply with these Terms and Conditions.
+        </p>
+
+        <p>
+          If you do not agree with these terms, please do not
+          subscribe to or use our services.
+        </p>
+      </section>
+
+      <section class="section" id="services">
+        <h2><span>02.</span> Our Broadband Services</h2>
+
+        <p>
+          STAR NET BROADBAND provides internet connectivity and
+          related services, subject to network availability,
+          technical feasibility and applicable authorizations.
+        </p>
+
+        <p>Our services may include:</p>
+
+        <ul>
+          <li>High-speed broadband internet connections.</li>
+          <li>Fiber-optic internet services, where available.</li>
+          <li>Different internet subscription plans.</li>
+          <li>New connection and installation services.</li>
+          <li>Technical support and troubleshooting.</li>
+          <li>Connection renewal and account-related assistance.</li>
+        </ul>
+
+        <p>
+          Actual service availability depends on your location,
+          network infrastructure and technical feasibility.
+        </p>
+      </section>
+
+      <section class="section" id="plans">
+        <h2><span>03.</span> Broadband Plans & Pricing</h2>
+
+        <p>
+          Customers can select from the broadband plans offered
+          by STAR NET BROADBAND at the time of subscription.
+        </p>
+
+        <ul>
+          <li>Plan prices, validity and speed details will be communicated before subscription.</li>
+          <li>Applicable taxes and other charges will be disclosed as required.</li>
+          <li>Plan benefits will be governed by the selected subscription.</li>
+          <li>Promotional offers may have additional eligibility conditions.</li>
+          <li>Any changes to existing plans will be communicated as required by applicable regulations.</li>
+        </ul>
+
+        <p>
+          Customers are encouraged to verify the selected plan
+          details before completing payment.
+        </p>
+      </section>
+
+      <section class="section" id="payment">
+        <h2><span>04.</span> Payment Terms</h2>
+
+        <p>
+          Customers must pay applicable subscription charges
+          according to their selected plan and billing cycle.
+        </p>
+
+        <ul>
+          <li>Payments must be made through authorized payment channels.</li>
+          <li>Customers should retain payment receipts or transaction references.</li>
+          <li>Connection activation or renewal may depend on successful payment confirmation.</li>
+          <li>Customers should report duplicate, failed or incorrect transactions promptly.</li>
+          <li>Outstanding dues, where applicable, may affect continued service.</li>
+        </ul>
+
+        <div class="highlight">
+          <p>
+            Always verify the official payment details of
+            STAR NET BROADBAND before transferring money.
+            Never share your OTP, PIN or banking password.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="installation">
+        <h2><span>05.</span> Installation & Activation</h2>
+
+        <p>
+          New broadband connections are subject to service
+          availability and technical feasibility at the
+          customer's location.
+        </p>
+
+        <ul>
+          <li>Customers must provide accurate installation details.</li>
+          <li>Installation appointments will be scheduled based on availability.</li>
+          <li>Access to the installation premises must be provided by the customer.</li>
+          <li>Additional installation charges, if any, must be communicated before the work.</li>
+          <li>Activation may take place after installation and necessary technical verification.</li>
+        </ul>
+
+        <p>
+          Installation timelines may vary depending on infrastructure,
+          permissions, weather and other practical circumstances.
+        </p>
+      </section>
+
+      <section class="section" id="speed">
+        <h2><span>06.</span> Internet Speed & Performance</h2>
+
+        <p>
+          Broadband speed may vary depending on several technical
+          and environmental factors.
+        </p>
+
+        <p>These may include:</p>
+
+        <ul>
+          <li>Network congestion and available bandwidth.</li>
+          <li>Wi-Fi signal strength and router placement.</li>
+          <li>Customer device capabilities.</li>
+          <li>Number of connected devices.</li>
+          <li>Distance from the Wi-Fi router.</li>
+          <li>Third-party websites, servers and applications.</li>
+          <li>Local network conditions and maintenance activities.</li>
+        </ul>
+
+        <p>
+          Advertised plan speeds are subject to the applicable
+          plan description and regulatory requirements.
+          Customers should use a properly connected device and
+          suitable testing method to assess connection performance.
+        </p>
+      </section>
+
+      <section class="section" id="usage">
+        <h2><span>07.</span> Fair Usage Policy (FUP)</h2>
+
+        <p>
+          Certain broadband plans may include a Fair Usage Policy
+          or data usage limit.
+        </p>
+
+        <p>
+          Where applicable, the usage allowance, speed conditions
+          and any post-limit restrictions will be disclosed
+          in the relevant plan details.
+        </p>
+
+        <p>
+          Customers must not use the broadband connection for
+          unlawful activities or activities that interfere with
+          the security, stability or operation of the network.
+        </p>
+
+        <p>
+          Any traffic management measures will be subject to
+          applicable regulations and the disclosed plan terms.
+        </p>
+      </section>
+
+      <section class="section" id="availability">
+        <h2><span>08.</span> Service Availability & Downtime</h2>
+
+        <p>
+          We aim to provide reliable internet connectivity.
+          However, uninterrupted service cannot be guaranteed
+          in every circumstance.
+        </p>
+
+        <p>Temporary interruptions may occur due to:</p>
+
+        <ul>
+          <li>Scheduled network maintenance.</li>
+          <li>Power outages or electrical failures.</li>
+          <li>Fiber cuts or infrastructure damage.</li>
+          <li>Hardware or technical failures.</li>
+          <li>Severe weather or other events beyond reasonable control.</li>
+        </ul>
+
+        <p>
+          We will make reasonable efforts to restore service
+          as soon as practical and provide applicable service
+          remedies in accordance with the relevant regulations
+          and customer agreement.
+        </p>
+      </section>
+
+      <section class="section" id="responsibility">
+        <h2><span>09.</span> Customer Responsibilities</h2>
+
+        <p>Customers agree to:</p>
+
+        <ul>
+          <li>Provide accurate personal and installation information.</li>
+          <li>Make payments within the applicable billing period.</li>
+          <li>Use internet services lawfully and responsibly.</li>
+          <li>Keep account credentials and passwords confidential.</li>
+          <li>Prevent unauthorized use of their broadband connection.</li>
+          <li>Maintain their own devices and home networking equipment.</li>
+          <li>Cooperate with authorized technical staff during service visits.</li>
+          <li>Report technical issues or suspected security incidents promptly.</li>
+        </ul>
+
+        <p>
+          Customers must not misuse the network or engage in
+          activities prohibited by applicable law.
+        </p>
+      </section>
+
+      <section class="section" id="equipment">
+        <h2><span>10.</span> Equipment & Router Policy</h2>
+
+        <p>
+          Broadband installation may involve routers, optical
+          network terminals (ONTs), cables and other networking
+          equipment.
+        </p>
+
+        <ul>
+          <li>Equipment ownership and rental conditions will be disclosed at the time of installation.</li>
+          <li>Customers must take reasonable care of equipment supplied by the provider.</li>
+          <li>Customers must not intentionally damage or tamper with provider-owned equipment.</li>
+          <li>Repair or replacement charges may apply where customer-caused damage is established and applicable terms permit such charges.</li>
+          <li>Provider-owned equipment must be returned upon termination when required.</li>
+        </ul>
+
+        <p>
+          Warranty, replacement and maintenance conditions will
+          depend on the applicable equipment arrangement.
+        </p>
+      </section>
+
+      <section class="section" id="refund">
+        <h2><span>11.</span> Cancellation & Refund Policy</h2>
+
+        <p>
+          Customers who wish to cancel their broadband subscription
+          should contact our customer support team.
+        </p>
+
+        <p>
+          Refund eligibility will depend on the selected plan,
+          payment status, services already provided, applicable
+          consumer protection requirements and the circumstances
+          of cancellation.
+        </p>
+
+        <ul>
+          <li>Refund requests must be submitted through an authorized support channel.</li>
+          <li>Duplicate or incorrectly processed payments will be reviewed.</li>
+          <li>Eligible refunds will be processed through an appropriate payment method.</li>
+          <li>Any deductions must have a lawful and disclosed basis.</li>
+          <li>Equipment deposits, if applicable, will be handled according to the disclosed equipment agreement.</li>
+        </ul>
+
+        <div class="highlight">
+          <p>
+            No blanket no-refund condition overrides a customer's
+            rights under applicable Indian law.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="suspension">
+        <h2><span>12.</span> Suspension & Termination</h2>
+
+        <p>
+          Service suspension or termination may occur in
+          accordance with the customer agreement and applicable
+          legal requirements.
+        </p>
+
+        <p>Possible reasons may include:</p>
+
+        <ul>
+          <li>Customer-requested cancellation.</li>
+          <li>Non-payment of applicable charges after required notice.</li>
+          <li>Fraudulent or unauthorized use.</li>
+          <li>Violation of applicable service terms.</li>
+          <li>Legal or regulatory directions.</li>
+          <li>Permanent technical or commercial unavailability of service.</li>
+        </ul>
+
+        <p>
+          Wherever required, customers will receive appropriate
+          notice and an opportunity to resolve the issue before
+          suspension or termination.
+        </p>
+      </section>
+
+      <section class="section" id="liability">
+        <h2><span>13.</span> Limitation of Liability</h2>
+
+        <p>
+          STAR NET BROADBAND will make reasonable efforts to
+          maintain reliable services and provide customer support.
+        </p>
+
+        <p>
+          To the extent permitted by applicable law, we are not
+          responsible for interruptions or failures caused by
+          circumstances outside our reasonable control, including
+          third-party network failures, power outages or natural
+          events.
+        </p>
+
+        <p>
+          Nothing in these Terms excludes or limits any liability
+          or customer rights that cannot legally be excluded or
+          limited under applicable Indian law.
+        </p>
+      </section>
+
+      <section class="section" id="privacy">
+        <h2><span>14.</span> Privacy & Personal Information</h2>
+
+        <p>
+          We value customer privacy and handle personal
+          information according to our Privacy Policy and
+          applicable data protection laws.
+        </p>
+
+        <p>
+          Information may be collected and processed for
+          connection installation, billing, customer support,
+          network operations and legal compliance.
+        </p>
+
+        <p>
+          Please read our complete
+          <a href="privacy-policy.html">Privacy Policy</a>
+          to understand how your information is handled.
+        </p>
+      </section>
+
+      <section class="section" id="changes">
+        <h2><span>15.</span> Changes to These Terms</h2>
+
+        <p>
+          STAR NET BROADBAND may revise these Terms and Conditions
+          to reflect changes in services, business operations
+          or applicable laws.
+        </p>
+
+        <p>
+          Updated terms will be published on this page with
+          a revised effective date.
+        </p>
+
+        <p>
+          Where required, customers will be notified of material
+          changes before they take effect.
+        </p>
+      </section>
+
+      <section class="section" id="law">
+        <h2><span>16.</span> Governing Law & Dispute Resolution</h2>
+
+        <p>
+          These Terms and Conditions are governed by the laws
+          applicable in India.
+        </p>
+
+        <p>
+          Customers may contact our support team to resolve
+          service-related concerns.
+        </p>
+
+        <p>
+          Nothing in these terms prevents customers from
+          approaching the appropriate consumer forum, regulatory
+          authority or other competent legal body.
+        </p>
+
+        <p>
+          Any dispute will be handled by the competent authority
+          or court in accordance with applicable law.
+        </p>
+      </section>
+
+      <section class="section" id="contact">
+        <h2><span>17.</span> Contact & Customer Support</h2>
+
+        <p>
+          For questions about these Terms and Conditions,
+          broadband subscriptions, payments, installations
+          or complaints, please contact STAR NET BROADBAND.
+        </p>
+
+        <div class="contact-card">
+          <h3>STAR NET BROADBAND</h3>
+
+          <p>Customer Support & Service Enquiries</p>
+
+          <!-- Replace these placeholders with actual details -->
+
+          <p>
+            📍 Address:
+            [Enter Your Business Address]
+          </p>
+
+          <p>
+            📞 Phone:
+            <a href="tel:+91XXXXXXXXXX">
+              [Your Contact Number]
+            </a>
+          </p>
+
+          <p>
+            ✉️ Email:
+            <a href="mailto:your@email.com">
+              [Your Business Email]
+            </a>
+          </p>
+
+          <p>
+            🌐 Website:
+            <a href="index.html">
+              STAR NET BROADBAND
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <div class="highlight">
+        <p>
+          <b>Thank You for Choosing STAR NET BROADBAND!</b>
+          We appreciate your trust and look forward to
+          providing you with a better internet experience.
+        </p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+
+      <a href="privacy-policy.html">
+        Privacy Policy
+      </a>
+
+      <a href="terms-and-conditions.html">
+        Terms & Conditions
+      </a>
+
+      <a href="index.html#contact">
+        Contact Us
+      </a>
+    </div>
+
+    <p>
+      © <span id="year"></span> STAR NET BROADBAND.
+      All Rights Reserved.
+    </p>
+
+    <p style="margin-top:8px">
+      Connecting You to a Better Digital Future.
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
